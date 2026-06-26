@@ -4,7 +4,6 @@
 
 <br />
 
-<!-- Miku GIFs -->
 <img src="https://media.giphy.com/media/Hs1ZdBBpaHO9y/giphy.gif" width="160" alt="Hatsune Miku dancing — GIF from GIPHY" />
 &nbsp;&nbsp;&nbsp;
 <img src="https://media.giphy.com/media/NknysRm1z1qPVsec4d/giphy.gif" width="160" alt="Cute Miku-style GIF from GIPHY" />
