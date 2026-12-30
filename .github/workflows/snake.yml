@@ -1,4 +1,4 @@
-name: Teal snake
+name: Miku encore
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/snake.yml"]
+    paths: [".github/workflows/snake.yml", ".github/scripts/miku.py"]
 
 permissions:
   contents: write
@@ -16,6 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
       - name: Draw the snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -23,6 +27,10 @@ jobs:
           outputs: |
             dist/snake-light.svg?color_snake=#E8489F&color_dots=#EBEDF0,#B5EDE8,#7ADDD5,#39C5BB,#168F87
             dist/snake-dark.svg?color_snake=#FF6DB8&color_dots=#161B22,#0E4744,#168F87,#39C5BB,#8FF0E8
+
+      - name: Turn the snake into Miku
+        continue-on-error: true # worst case, the plain snake is published
+        run: python3 .github/scripts/miku.py dist/snake-light.svg dist/snake-dark.svg
 
       - name: Publish to the output branch
         env:
@@ -35,5 +43,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -qm "Update teal snake"
+          git commit -qm "Update Miku encore"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
