@@ -30,7 +30,7 @@ I build full-stack web and mobile apps, from first sketch to final encore ~ ♪
 - 🛠️ **Build:** React, Next.js and Expo, mostly on Firebase or Supabase
 - 🧪 **Test:** unit and e2e with Vitest and Playwright
 - 🚀 **Ship:** Netlify and Vercel
-- 💌 **Care:** maintenance, quick hotfixes and friendly support
+- 💌 **Care:** maintenance, hotfixes and support
 
 <img src="assets/divider.svg" alt="" width="100%" height="16" />
 
