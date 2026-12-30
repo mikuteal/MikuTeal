@@ -7,7 +7,7 @@
 
 <h3>Hello hello ~ ♪ welcome to the show ☆</h3>
 
-<img src="https://media.giphy.com/media/Hs1ZdBBpaHO9y/giphy.gif" width="180" alt="Hatsune Miku dancing" />
+<img src="assets/miku-dance.svg" width="350" alt="Pixel Hatsune Miku dancing and spinning" />
 
 **Full-Stack Web & Mobile Developer**
 
@@ -72,8 +72,8 @@ Ask me about ~
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mikuteal/MikuTeal/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/mikuteal/MikuTeal/output/snake-light.svg" alt="Chibi Hatsune Miku running across my GitHub contributions" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mikuteal/MikuTeal/output/miku-live-dark.svg" />
+  <img src="https://raw.githubusercontent.com/mikuteal/MikuTeal/output/miku-live-light.svg" alt="Pixel Hatsune Miku singing to a crowd, with one light stick for each week of my GitHub contributions" width="100%" />
 </picture>
 
 **GitHub** → [@MikuTeal](https://github.com/mikuteal) &nbsp;·&nbsp; **GitLab** → [@MikuTeal](https://gitlab.com/mikuteal)
@@ -84,6 +84,6 @@ _Thanks for coming to the show — stay teal, stay curious ~ ♪_
 
 <img src="assets/sparkle-row.svg" alt="" width="240" />
 
-<sub>GIF from <a href="https://giphy.com">GIPHY</a> · Hatsune Miku © <a href="https://piapro.net/intl/en_for_creators.html">Crypton Future Media, Inc.</a> 2007 · <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a><br />Banner & dividers are original SVGs</sub>
+<sub>Hatsune Miku © <a href="https://piapro.net/intl/en_for_creators.html">Crypton Future Media, Inc.</a> 2007 · <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a><br />Pixel Miku is fan art made for this profile</sub>
 
 </div>
