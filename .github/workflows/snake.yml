@@ -1,0 +1,39 @@
+name: Teal snake
+
+on:
+  schedule:
+    - cron: "39 3 * * *" # daily, 03:39 UTC (39 = mi-ku)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#E8489F&color_dots=#EBEDF0,#B5EDE8,#7ADDD5,#39C5BB,#168F87
+            dist/snake-dark.svg?color_snake=#FF6DB8&color_dots=#161B22,#0E4744,#168F87,#39C5BB,#8FF0E8
+
+      - name: Publish to the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir publish
+          cp dist/*.svg publish/
+          cd publish
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update teal snake"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
